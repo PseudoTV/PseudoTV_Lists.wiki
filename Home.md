@@ -12,7 +12,7 @@ _youtube_channels_networks.ini & youtube_playlists_networks.ini_
 
 `Playlist Type = "7" for Playlists, "8" for Channels`
 
-`Limit = "25", "50", "100", "200" per YoutubeID`
+`Limit = "25", "50", "100", "200"`
 
 `Sort Order = "0" for Default, "1" for Random, "2" for Reverse`
 
