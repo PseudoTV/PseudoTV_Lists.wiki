@@ -8,6 +8,7 @@ _youtube_channels.ini & youtube_playlists.ini_
 
 _youtube_channels_networks.ini & youtube_playlists_networks.ini_
 
+`Genre = TV, Movies, Episodes, Sports, Kids, News, Music, Other`
 `Playlist Type = "7" for Playlists, "8" for Channels`
 
 `Limit = 25-200`
