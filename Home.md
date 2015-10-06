@@ -2,11 +2,11 @@ Welcome to the PseudoTV_Lists wiki!
 
 **Format Guidelines:**
 
-youtube_channels.ini & youtube_playlists.ini
+_youtube_channels.ini & youtube_playlists.ini_
 
 `YoutubeID,Channel Name`
 
-youtube_channels_networks.ini & youtube_channels_networks.ini
+_youtube_channels_networks.ini & youtube_channels_networks.ini_
 
 `Playlist Type = "7" for Playlists, "8" for Channels`
 
