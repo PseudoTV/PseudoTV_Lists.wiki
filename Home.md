@@ -6,7 +6,7 @@ _youtube_channels.ini & youtube_playlists.ini_
 
 `YoutubeID,Channel Name`
 
-_youtube_channels_networks.ini & youtube_channels_networks.ini_
+_youtube_channels_networks.ini & youtube_playlists_networks.ini_
 
 `Playlist Type = "7" for Playlists, "8" for Channels`
 
